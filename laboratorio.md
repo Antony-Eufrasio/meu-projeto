@@ -1,1 +1,6 @@
-
+![Configuração Inicial](imagens/print1.png)
+![Criar Repositório Local](imagens/print2.png)
+![Configuração Inicial](imagens/print3.png)
+![Configuração Inicial](imagens/print4.png)
+![Configuração Inicial](imagens/print5.png)
+![Configuração Inicial](imagens/print6.png)
